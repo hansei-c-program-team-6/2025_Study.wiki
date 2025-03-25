@@ -1,1 +1,1 @@
-Welcome to the 2025Study wiki!
+Welcome to the 250324_STUDY wiki!
