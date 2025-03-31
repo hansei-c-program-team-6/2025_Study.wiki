@@ -1,9 +1,10 @@
+```
 #include <stdio.h>
 void SumInteger(int num)
 {
 	int sum = 0;
-	for (int i = 1; i <= num; ++i)
-		sum = sum + i;
+	for (int i = 1; i <= num; ++1)
+		sum = sum + 1;
 	printf("sum = %d\n", sum);
 }
 int main()
@@ -12,13 +13,15 @@ int main()
 	SumInteger(10);
 	SumInteger(100);
 }
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //void SumInteger()
 //{
 //	int sum = 0;
-//	for (int i = 1; i <= 100; ++i)
-//		sum = sum + i;
+//	for (int i = 1; i <= 10; ++1)
+//		sum = sum + 1;
 //	printf("sum = %d\n", sum);
 //}
 //int main()
@@ -27,49 +30,56 @@ int main()
 //	SumInteger();
 //	SumInteger();
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
 //	int sum = 0;
-//	for (int i = 1; i <= 10; ++i)
-//		sum = sum + i;
+//	for (int i = 1; i <= 10; ++1)
+//		sum = sum + 1;
 //	printf("sum = %d\n", sum);
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
 //	int sum = 0;
-//	for (int i = 1; i <= 10; ++i)
+//	for (int i = 1; i <= 10; ++1)
 //	{
-//		sum = sum + i;
+//		sum = sum + 1;
 //	}
 //	printf("sum = %d\n", sum);
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
-//	for (int i = 1; i <= 10; ++i)
+//	for (int i = 1; i < 10; ++i)
 //		printf("%d\n", i);
 //
 //	int sum = 0;
-//	for (int i = 1; i <=3; ++i)
+//	for (int i = 1; i <= 3; ++1)
 //	{
 //		printf("sum = %d\n", sum);
 //		sum = sum + 1;
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
-//	for (int i = 1; i <= 10; ++i)
+//	for (int i = 1; i < 10; ++i)
 //		printf("%d\n", i);
 //
 //	int sum = 0;
-//
 //	printf("sum = %d\n", sum);
 //	sum = sum + 1;
 //	printf("sum = %d\n", sum);
@@ -78,45 +88,62 @@ int main()
 //	sum = sum + 3;
 //	printf("sum = %d\n", sum);
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
 //	int n = 100;
 //	for (int i = 0; i < n; ++i)
 //	{
-//		if ( i % 2 == 0 ) //if ( i => 짝수)
-//		printf("[%d] : %d\n", i, i + 1);
+//		if(i%2 == 0) //if( i => 짝수)
+//			printf("[%d} : %d\n", i, i + 1);
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
 //	int n = 100;
-//	for (int i = 0; i < n; i=i+2)
+//	for (int i = 0; i < n; i = i+2)
 //	{
-//		printf("[%d] : %d\n", i, i + 1);
+//		printf("[%d} : %d\n", i, i + 1);
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
 //	int n = 100;
-//	for (int i = 0; i < n; ++i)
-//		printf("[%d] : %d\n", i, i + 1);
+//	for (int i = 0; i < n; ++1)
+//		printf("[%d} : %d\n", i, i + 1);
 //}
-
+```
+--------------------------------------
+```
+//#include <stdio.h>
+//int main()
+//{
+//	int n = 10;
+//	for (int i = 0; i < n; ++1)
+//		printf("[%d} : %d\n", i, i + 1);
+//}
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //#include <conio.h>
 //int main()
 //{
 //	int run = 1;
-//
 //	while (run)
 //	{
-//		printf("문자 입력해(종료 : q) : ");
+//		printf("문자 입력해(종료:q) : ");
 //		char c = _getch();
 //		if (c == 'q')
 //			run = 0;
@@ -124,41 +151,38 @@ int main()
 //			printf("Hello! : %c\n", c);
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //#include <conio.h>
 //int main()
 //{
 //	while (1)
 //	{
-//		printf("문자 입력해(종료 : q) : ");
+//		printf("문자 입력해(종료:q) : ");
 //		char c = _getch();
 //		if (c == 'q')
 //			break;
 //		printf("Hello! : %c\n", c);
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
-//	int i = 0;
+//	int i = 10;
 //	while (i < 5)
 //	{
 //		printf("int : %d\n", i);
-//		++i;
+//		++1;
 //	}
 //}
-
-//#include <stdio.h>
-//int main()
-//{
-//	for (int i = 0; i < 5; ++i)
-//	{
-//		printf("int : %d\n", i+1);
-//	}
-//}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
@@ -167,37 +191,47 @@ int main()
 //		printf("int : %d\n", i);
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
-//	for (int i = 1; i <= 5; ++1)
+//	for (int i = 1; i <= 5; ++i)
 //	{
-//		printf("int : %d\n", 1);
+//		printf("int : %d\n", i);
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //#include <conio.h>
 //int main()
 //{
+//
 //	switch (_getch()-'0')
 //	{
 //	case 1:
 //		printf("A : %d\n", 1);
 //		break;
+//
 //	case 2:
-//		printf("B : %d\n", 2);
+//		printf("A : %d\n", 2);
 //		break;
+//
 //	case 3:
-//		printf("C : %d\n", 3);
+//		printf("A : %d\n", 3);
 //		break;
+//
 //	default:
 //		printf("default \n");
 //		break;
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{	
@@ -208,18 +242,48 @@ int main()
 //	case 1:
 //		printf("A : %d\n", 1);
 //		break;
+//
 //	case 2:
-//		printf("B : %d\n", 2);
+//		printf("A : %d\n", 2);
 //		break;
+//
 //	case 3:
-//		printf("C : %d\n", 3);
+//		printf("A : %d\n", 3);
 //		break;
+//
 //	default:
 //		printf("default \n");
 //		break;
 //	}
 //}
-
+```
+--------------------------------------
+```
+//#include <stdio.h>
+//int main()
+//{
+//	switch (5)
+//	{
+//	case 1:
+//		printf("A : %d\n", 1);
+//		break;
+//
+//	case 2:
+//		printf("A : %d\n", 2);
+//		break;
+//
+//	case 3:
+//		printf("A : %d\n", 3);
+//		break;
+//
+//	default:
+//		printf("default \n");
+//		break;
+//	}
+//}
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
@@ -228,15 +292,19 @@ int main()
 //	case 1:
 //		printf("A : %d\n", 1);
 //		break;
+//
 //	case 2:
-//		printf("B : %d\n", 2);
+//		printf("A : %d\n", 2);
 //		break;
+//
 //	case 3:
-//		printf("C : %d\n", 3);
+//		printf("A : %d\n", 3);
 //		break;
-//	}
+//			}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
@@ -252,23 +320,27 @@ int main()
 //		printf("Hello False\n");
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
 //	int a = 10;
 //	int b = 20;
 //
-//	if ( a < b )
+//	if (a < b)
 //	{
 //		printf("Hello True\n");
 //	}
-//	if ( a > b )
+//	if (a > b)
 //	{
 //		printf("Hello False\n");
 //	}
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
@@ -281,30 +353,46 @@ int main()
 //		printf("Hello False\n");
 //	}
 //}
-
+```
+--------------------------------------
+```
+//#include <stdio.h>
+//int main()
+//{
+//	if(1)
+//	{
+//		printf("Hello\n");
+//	}
+//}
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
 //	int n = 10;
 //
 //	printf("%d : %d\n", sizeof(int), sizeof(n));
-//	printf("%p : %d\n", &n, n);
-//	printf("%p L %d\n", &n + 1, n + 1);
-//
+//	printf("%p : %d\n, &n, n");  // %p : 주소, %d : 정수   
+//	printf("%p : %d\n, &n+1, n+1");
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
 //{
 //	int n = 10;
 //
 //	printf("%d : %d\n", sizeof(int), sizeof(n));
-//	printf("%p : %d\n", &n, n);
-//
+//	printf("%p : %d\n, &n, n");  // %p : 주소, %d : 정수   
 //}
-
+```
+--------------------------------------
+```
 //#include <stdio.h>
 //int main()
+//
 //{
 //	char c = 10;
 //	short s = 10;
@@ -319,18 +407,22 @@ int main()
 //	printf("%d : %d\n", sizeof(long), sizeof(l));
 //	printf("%d : %d\n", sizeof(float), sizeof(f));
 //	printf("%d : %d\n", sizeof(double), sizeof(d));
-//
 //}
+```
+--------------------------------------
+```
+#include <stdio.h>
+int main() {
+	int n1 = 1;
+	int n2 = 2;
 
-//#include <stdio.h>
-//int main()
-//{
-//	int n1 = 1;
-//	int n2 = 2;
-//
-//	printf("%d + %d = %d\n", 1, 2, 3);
-//	printf("%d + %d = %d\n", 1, 2, 1 + 2);
-//	printf("%d + %d = %d\n", n1, n2, n1 + n2);
-//	int r = n1 + n2;
-//	printf("%d + %d = %d\n", n1, n2, r);
-//}
+	printf("%d +%d = %d\n", 1, 2, 3);
+	printf("%d +%d = %d\n", 1, 2, 1+2);
+	printf("%d +%d = %d\n", n1, n2, n1+n2);
+
+	int r = n1 + n2;
+
+	printf("%d +%d = %d\n", n1, n2, r);
+}
+```
+--------------------------------------
