@@ -1,3 +1,28 @@
+# 수업내용
+
+***조건문***
+
+- if, else
+- switch_case
+
+***반복문***
+
+- for
+- while
+
+***수치형식정수***
+
+- char : 1byte
+- short : 2 byte
+- int, long : 4byte
+
+***수치형식실수***
+
+- float(실수) : 4byte
+- double(실수) : 8byte
+
+
+# 수업코드
 ```
 #include <stdio.h>
 void SumInteger(int num)
