@@ -1,7 +1,6 @@
 #include <stdio.h>
 
-///1
-
+* 
 void swithch_console(int hs, int ihs)
 {
 	int a = hs;
